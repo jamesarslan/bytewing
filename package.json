@@ -1,0 +1,17 @@
+{
+  "name": "bytewing",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/flight.mjs && node tests/world.mjs && node tests/pad.mjs",
+    "start": "node serve.mjs"
+  },
+  "author": "James Arslan",
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "wabt": "1.0.39"
+  }
+}
