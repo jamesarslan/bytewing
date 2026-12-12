@@ -18,6 +18,20 @@ body,
   margin: 0;
   overscroll-behavior: none;
   overflow: hidden;
+  touch-action: pan-y;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+#root > :not(dialog) {
+  touch-action: none;
+}
+dialog {
+  touch-action: pan-y;
+}
+/* A native modal lives in the top layer. The fallback stays in #root. */
+#root,
+dialog:not(.sheet) {
+  transform: var(--fit, none);
 }
 body {
   background: var(--navy);

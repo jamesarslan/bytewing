@@ -1,12 +1,12 @@
 {
   "name": "bytewing",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node tests/flight.mjs && node tests/world.mjs && node tests/pad.mjs",
+    "test": "node tests/flight.mjs && node tests/world.mjs && node tests/pad.mjs && node tests/viewport.mjs",
     "start": "node serve.mjs"
   },
   "author": "James Arslan",

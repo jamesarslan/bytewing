@@ -1,4 +1,5 @@
 import { scene } from './scene.js'
+import { fitGame } from './viewport.js'
 import { gamepad } from './pad.js'
 import { routes, stars, allStars } from './world.js'
 import { sim, clock, stepTime } from './game.js'
@@ -103,6 +104,7 @@ function run() {
   const world = scene(el('back'), el('view'))
   const touch = matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints > 0
   s.touch = touch
+  const screenScale = fitGame(root)
   root.classList.toggle('touch', touch)
   const $ = (n) => root.querySelector('[data-act="' + n + '"]')
   const get = (k, d = 0) => {
@@ -509,7 +511,7 @@ function run() {
         id: e.pointerId,
         x: fixed ? box.x + box.width / 2 : e.clientX,
         y: fixed ? box.y + box.height / 2 : e.clientY,
-        r: fixed ? box.width * 0.36 : 75,
+        r: fixed ? box.width * 0.36 : 75 * screenScale(),
       }
       area.setPointerCapture(e.pointerId)
       move(e)
@@ -517,7 +519,7 @@ function run() {
     function move(e) {
       if (!pointer || e.pointerId !== pointer.id) return
       if (pointer.azimuth !== undefined) {
-        s.orbit = pointer.azimuth - ((e.clientX - pointer.x) * Math.PI * 2) / min(820, w)
+        s.orbit = pointer.azimuth - ((e.clientX - pointer.x) * Math.PI * 2) / (min(820, w) * screenScale())
         dirty = true
         return
       }

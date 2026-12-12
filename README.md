@@ -2,7 +2,7 @@
 
 **[Play in your browser](https://jamesarslan.com/fun/bytewing/)** · [Download Bytewing.html](https://github.com/jamesarslan/bytewing/releases/latest/download/Bytewing.html) · [MIT license](LICENSE)
 
-A little yellow plane, three airfields and a chain of islands in one **74,328-byte HTML file**. Take the Lark 7 through Sunbreak Bay, follow the ridge into Needle Pass or cut back across the harbor in a timed race.
+A little yellow plane, three airfields and a chain of islands in one **75,195-byte HTML file**. Take the Lark 7 through Sunbreak Bay, follow the ridge into Needle Pass or cut back across the harbor in a timed race.
 
 [![The Lark 7 banking toward a gate over Sunbreak Bay, with a lighthouse, a suspension bridge and a hot-air balloon](docs/preview.webp)](https://jamesarslan.com/fun/bytewing/)
 
@@ -33,7 +33,7 @@ Select **Fly now**. The first gate is straight ahead. Make a short correction le
 | Paint or sky | V / L | |
 | Restart or full screen | R / F | |
 
-**Touch and mouse** work by dragging on the sky. Before takeoff, drag sideways to look around your plane. Touchscreens also get a thumbstick. Change power with the slider or the + and − buttons. Tap the camera for cockpit and wide chase views. The pause menu gives access to the chart, controls and paint options.
+**Touch and mouse** work by dragging on the sky. Before takeoff, drag sideways to look around your plane. Touchscreens also get a thumbstick. Change power with the slider or the + and − buttons. Tap the camera for cockpit and wide chase views. The pause menu gives access to the chart, controls and paint options. You can bank and adjust power together without pinching the page. If the browser restores a zoomed tab, the [viewport code](src/viewport.js) fits the flight and menus back on screen.
 
 ## How it fits
 
@@ -41,7 +41,7 @@ Select **Fly now**. The first gate is straight ahead. Make a short correction le
 
 The [landscape](src/world.js), [aircraft](src/plane.js), [sky](src/sky.js) and [instruments](src/cockpit.js) are drawn from code. The scene uses WebGL with adaptive resolution. A [software rasterizer](src/render.js) draws the same geometry to a 2D canvas when WebGL is unavailable. The screenshot above is only for this README and the portfolio.
 
-The uncompressed release file is 74,328 bytes (34,279 bytes with gzip at level 9). The build fails above 100,000 bytes. The portfolio adds discovery metadata and applies the same size limit.
+The uncompressed release file is 75,195 bytes (34,613 bytes with gzip at level 9). The build fails above 100,000 bytes. The portfolio adds discovery metadata and applies the same size limit.
 
 ## Run or self-host
 
