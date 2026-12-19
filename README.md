@@ -1,6 +1,6 @@
 # Bytewing
 
-**[Play in your browser](https://jamesarslan.com/fun/bytewing/)** · [Download Bytewing.html](https://github.com/jamesarslan/bytewing/releases/latest/download/Bytewing.html) · [MIT license](LICENSE)
+**[Play in your browser](https://jamesarslan.com/fun/bytewing/)** · [Download Bytewing.html](https://github.com/jamesarslan/bytewing/releases/latest/download/Bytewing.html) · [MITNC-1.0 license](LICENSE)
 
 A little yellow plane, three airfields and a chain of islands in one **75,195-byte HTML file**. Take the Lark 7 through Sunbreak Bay, follow the ridge into Needle Pass or cut back across the harbor in a timed race.
 
